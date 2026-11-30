@@ -558,3 +558,8 @@
 2026-11-29 19:00:00,Temperatura,offset: Kriging spherical | residuo: TPS suav=1,0.518,0.292,10
 2026-11-29 19:00:00,Humedad,offset: Kriging exponential | residuo: sin residuo,4.974,0.122,8
 2026-11-29 19:00:00,Radiacion,Noche (0 W/m2),0.0,,14
+2026-11-30 05:00:00,PM10,offset: TPS suav=1 | residuo: Kriging exponential,13.732,0.148,12
+2026-11-30 05:00:00,PM25,offset: Kriging exponential | residuo: TPS suav=1,5.237,0.354,10
+2026-11-30 05:00:00,Temperatura,offset: TPS suav=1 | residuo: TPS suav=1,1.423,0.105,9
+2026-11-30 05:00:00,Humedad,offset: Kriging exponential | residuo: Kriging exponential,17.33,0.072,7
+2026-11-30 05:00:00,Radiacion,Noche (0 W/m2),0.0,,12
