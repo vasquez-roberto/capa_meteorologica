@@ -682,3 +682,8 @@
 2026-12-12 14:00:00,Temperatura,offset: Kriging exponential | residuo: sin residuo,1.061,0.037,9
 2026-12-12 14:00:00,Humedad,offset: sin offset | residuo: Kriging exponential,2.752,-0.02,7
 2026-12-12 14:00:00,Radiacion,offset: TPS suav=1 | residuo: Kriging exponential,82.457,0.004,6
+2026-12-13 02:00:00,PM10,offset: IDW p=2 | residuo: Kriging exponential,30.757,0.348,15
+2026-12-13 02:00:00,PM25,offset: IDW p=2 | residuo: Kriging exponential,10.667,0.574,15
+2026-12-13 02:00:00,Temperatura,offset: Kriging exponential | residuo: Kriging exponential,1.219,0.188,9
+2026-12-13 02:00:00,Humedad,offset: IDW p=2 | residuo: Kriging exponential,5.289,0.215,7
+2026-12-13 02:00:00,Radiacion,Noche (0 W/m2),0.0,,13
