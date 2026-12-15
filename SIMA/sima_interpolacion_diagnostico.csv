@@ -697,3 +697,8 @@
 2026-12-14 09:00:00,Temperatura,offset: TPS suav=5 | residuo: TPS suav=1,0.421,0.614,8
 2026-12-14 09:00:00,Humedad,offset: IDW p=2 | residuo: TPS suav=1,2.06,0.159,6
 2026-12-14 09:00:00,Radiacion,Noche (0 W/m2),0.0,,13
+2026-12-15 06:00:00,PM10,offset: TPS suav=5 | residuo: Kriging exponential,6.287,0.151,15
+2026-12-15 06:00:00,PM25,offset: IDW p=2 | residuo: Kriging exponential,2.152,0.136,15
+2026-12-15 06:00:00,Temperatura,offset: Kriging spherical | residuo: TPS suav=1,0.732,0.494,9
+2026-12-15 06:00:00,Humedad,offset: Kriging exponential | residuo: TPS suav=1,6.358,0.234,6
+2026-12-15 06:00:00,Radiacion,Noche (0 W/m2),0.0,,13
