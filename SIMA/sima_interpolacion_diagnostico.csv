@@ -737,3 +737,4 @@
 2026-12-17 16:00:00,Temperatura,offset: IDW p=2 | residuo: sin residuo,0.861,0.013,8
 2026-12-17 16:00:00,Humedad,offset: Kriging spherical | residuo: TPS suav=1,2.845,0.173,6
 2026-12-17 16:00:00,Radiacion,offset: Kriging exponential | residuo: TPS suav=1,25.921,0.548,8
+2026-12-17 20:00:00,Radiacion,Noche (0 W/m2),0.0,,1
