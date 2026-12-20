@@ -783,3 +783,8 @@
 2026-12-19 18:00:00,Humedad,offset: Kriging exponential | residuo: sin residuo,5.498,-0.113,5
 2026-12-19 18:00:00,Radiacion,Noche (0 W/m2),0.0,,12
 2026-12-20 00:00:00,Radiacion,Noche (0 W/m2),0.0,,1
+2026-12-20 07:00:00,PM10,offset: TPS suav=1 | residuo: TPS suav=1,10.52,0.341,15
+2026-12-20 07:00:00,PM25,offset: Kriging exponential | residuo: IDW p=2,7.207,0.215,15
+2026-12-20 07:00:00,Temperatura,offset: Kriging exponential | residuo: sin residuo,0.913,-0.015,8
+2026-12-20 07:00:00,Humedad,offset: TPS suav=1 | residuo: Kriging exponential,2.449,0.331,5
+2026-12-20 07:00:00,Radiacion,Noche (0 W/m2),0.0,,12
