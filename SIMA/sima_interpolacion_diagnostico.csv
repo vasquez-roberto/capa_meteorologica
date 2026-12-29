@@ -941,3 +941,7 @@
 2026-12-28 12:00:00,Temperatura,offset: Kriging exponential | residuo: sin residuo,0.93,0.118,9
 2026-12-28 12:00:00,Humedad,offset: TPS suav=1 | residuo: sin residuo,3.566,-0.0,6
 2026-12-28 12:00:00,Radiacion,offset: Kriging exponential | residuo: TPS suav=1,59.423,0.118,6
+2026-12-28 20:00:00,PM10,offset: sin offset | residuo: Kriging exponential,20.588,0.055,15
+2026-12-28 20:00:00,PM25,offset: Kriging exponential | residuo: sin residuo,9.15,0.095,15
+2026-12-28 20:00:00,Temperatura,offset: sin offset | residuo: Kriging exponential,9.447,0.051,5
+2026-12-28 20:00:00,Radiacion,Noche (0 W/m2),0.0,,8
