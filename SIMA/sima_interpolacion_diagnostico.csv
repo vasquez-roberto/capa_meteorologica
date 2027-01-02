@@ -1009,3 +1009,8 @@
 2027-01-01 17:00:00,Temperatura,offset: IDW p=3 | residuo: IDW p=2,1.261,0.242,8
 2027-01-01 17:00:00,Humedad,offset: TPS suav=5 | residuo: TPS suav=1,2.349,0.194,6
 2027-01-01 17:00:00,Radiacion,offset: IDW p=2 | residuo: sin residuo,34.011,0.146,8
+2027-01-01 23:00:00,PM10,offset: TPS suav=5 | residuo: IDW p=2,22.325,0.324,15
+2027-01-01 23:00:00,PM25,offset: Kriging exponential | residuo: sin residuo,15.67,0.119,12
+2027-01-01 23:00:00,Temperatura,offset: Kriging exponential | residuo: TPS suav=1,0.481,0.609,7
+2027-01-01 23:00:00,Humedad,offset: Kriging spherical | residuo: TPS suav=1,1.442,0.453,5
+2027-01-01 23:00:00,Radiacion,Noche (0 W/m2),0.0,,13
